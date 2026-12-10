@@ -1,0 +1,460 @@
+{
+  "version": "2026.12.10",
+  "versionCode": 21,
+  "packs": {
+    "ru": {
+      "version": "2026.12.09.4",
+      "versionCode": 20,
+      "bytes": 15020401,
+      "sha256": "cbd7b02cf303fdd97adcc7856d16e333a7e9aac9b70ffda100ac9a02f4c30abe",
+      "url": "/dicts/v2/dict_ru.zip",
+      "stats": {
+        "ru": {
+          "words": 333676,
+          "links": 1476205
+        }
+      }
+    },
+    "en": {
+      "version": "2026.12.09.4",
+      "versionCode": 20,
+      "bytes": 14436226,
+      "sha256": "5f11ed498ba8dad5f4e7d0fd520975ae330d31f9afe0efd27c9998a3d8bfe0e1",
+      "url": "/dicts/v2/dict_en.zip",
+      "stats": {
+        "en": {
+          "words": 204656,
+          "links": 1905956
+        }
+      }
+    },
+    "kk": {
+      "version": "2026.12.10",
+      "versionCode": 21,
+      "bytes": 8356196,
+      "sha256": "10331ec122ceffcea5721c16b85b204a2670a8baabcc892be9c2cbe85c80417d",
+      "url": "/dicts/v2/dict_kk.zip",
+      "stats": {
+        "kk-Latn": {
+          "words": 151507,
+          "links": 430189
+        },
+        "kk": {
+          "words": 151794,
+          "links": 430414
+        }
+      }
+    },
+    "uk": {
+      "version": "2026.12.10",
+      "versionCode": 13,
+      "bytes": 6160454,
+      "sha256": "e4604842a99e6655e4dcc2d89dfaa6c56e5a7f4a64cb9212332b6e3f0b468084",
+      "url": "/dicts/v2/dict_uk.zip",
+      "stats": {
+        "uk": {
+          "words": 147634,
+          "links": 575095
+        }
+      }
+    },
+    "be": {
+      "version": "2026.12.10",
+      "versionCode": 13,
+      "bytes": 4943762,
+      "sha256": "18d3063cbce9eeb0c9b6464f4fc679d936d2f880c078432dfb1a4e929f33cd53",
+      "url": "/dicts/v2/dict_be.zip",
+      "stats": {
+        "be": {
+          "words": 155005,
+          "links": 416311
+        }
+      }
+    },
+    "uz": {
+      "version": "2026.12.10",
+      "versionCode": 13,
+      "bytes": 8320099,
+      "sha256": "391160e093f279b4a6f429631012844e7ff4cb61b0ee0ebd5383e1d158b075c1",
+      "url": "/dicts/v2/dict_uz.zip",
+      "stats": {
+        "uz-Cyrl": {
+          "words": 160000,
+          "links": 435475
+        },
+        "uz": {
+          "words": 160000,
+          "links": 433866
+        }
+      }
+    },
+    "az": {
+      "version": "2026.12.10",
+      "versionCode": 13,
+      "bytes": 3994163,
+      "sha256": "2daa790b785aa3e59445ea3cae173e027b4f6e3d0926ef60edfb37ca63d783f6",
+      "url": "/dicts/v2/dict_az.zip",
+      "stats": {
+        "az": {
+          "words": 160000,
+          "links": 418615
+        }
+      }
+    },
+    "ky": {
+      "version": "2026.12.10",
+      "versionCode": 13,
+      "bytes": 4541921,
+      "sha256": "055271c04bec94fbcf59f776cc5c18cd96139219b937448a95b6d4cf933e422e",
+      "url": "/dicts/v2/dict_ky.zip",
+      "stats": {
+        "ky": {
+          "words": 136130,
+          "links": 450400
+        }
+      }
+    },
+    "tg": {
+      "version": "2026.12.10",
+      "versionCode": 13,
+      "bytes": 4653353,
+      "sha256": "717766fea117ae99461f18634ff3fce2fb6d5d62cb6f47d013e0161fafd5d201",
+      "url": "/dicts/v2/dict_tg.zip",
+      "stats": {
+        "tg": {
+          "words": 113456,
+          "links": 496506
+        }
+      }
+    },
+    "tk": {
+      "version": "2026.12.10",
+      "versionCode": 13,
+      "bytes": 1069050,
+      "sha256": "f37cd5f28e5e9842963940ae4e6f52f909a8f8e036b7c1c1050123f7c61ee1b9",
+      "url": "/dicts/v2/dict_tk.zip",
+      "stats": {
+        "tk": {
+          "words": 43363,
+          "links": 117128
+        }
+      }
+    },
+    "ro": {
+      "version": "2026.12.10",
+      "versionCode": 13,
+      "bytes": 5324293,
+      "sha256": "c7c436a028483e688098705ea373d86107a027c84fe9b4dc36447794088ff100",
+      "url": "/dicts/v2/dict_ro.zip",
+      "stats": {
+        "ro": {
+          "words": 200000,
+          "links": 606182
+        }
+      }
+    },
+    "hy": {
+      "version": "2026.12.10",
+      "versionCode": 13,
+      "bytes": 5616902,
+      "sha256": "6be9c095599e85540ec57d6841a50f7630040686588050e90affde6a9de659f1",
+      "url": "/dicts/v2/dict_hy.zip",
+      "stats": {
+        "hy": {
+          "words": 144369,
+          "links": 558178
+        }
+      }
+    },
+    "ka": {
+      "version": "2026.12.10",
+      "versionCode": 13,
+      "bytes": 4626001,
+      "sha256": "c5f5c72e34c55e3b68fbca7f17d81efc48061dca03cae76923dc98bcefd65cc1",
+      "url": "/dicts/v2/dict_ka.zip",
+      "stats": {
+        "ka": {
+          "words": 160000,
+          "links": 416406
+        }
+      }
+    },
+    "es": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 6649675,
+      "sha256": "2cb3bb3437e3663f504c023152ea5d297475ca02d17fb0e89d2b2976cd31b155",
+      "url": "/dicts/v2/dict_es.zip",
+      "stats": {
+        "es": {
+          "words": 227868,
+          "links": 678311
+        }
+      }
+    },
+    "pt": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 6421505,
+      "sha256": "60bb3a3b92bb97a00363f5164ea72ba8c676efc6aa3c81f3d52a80d28b60c556",
+      "url": "/dicts/v2/dict_pt.zip",
+      "stats": {
+        "pt": {
+          "words": 187577,
+          "links": 647466
+        }
+      }
+    },
+    "fr": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 8132337,
+      "sha256": "fe61089fd3671794b3c5cc6809e1a1a1e40752e93ea2fd75f5e1efdf6b6c9575",
+      "url": "/dicts/v2/dict_fr.zip",
+      "stats": {
+        "fr": {
+          "words": 182874,
+          "links": 735872
+        }
+      }
+    },
+    "de": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 7554977,
+      "sha256": "587f066ea82572ae832beb2c66f30655d121155603e3e948bde39b8409291660",
+      "url": "/dicts/v2/dict_de.zip",
+      "stats": {
+        "de": {
+          "words": 236823,
+          "links": 656729
+        }
+      }
+    },
+    "it": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 7750920,
+      "sha256": "ad603d0b9bd913a6f71a58e9171f02816bf68872bd54258da602678ddd511e48",
+      "url": "/dicts/v2/dict_it.zip",
+      "stats": {
+        "it": {
+          "words": 212473,
+          "links": 744520
+        }
+      }
+    },
+    "nl": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 4274997,
+      "sha256": "8e09ef7b9364bc5cfd24603e711a72299fac55af2e85c54b5b078408a453d4e5",
+      "url": "/dicts/v2/dict_nl.zip",
+      "stats": {
+        "nl": {
+          "words": 209019,
+          "links": 390229
+        }
+      }
+    },
+    "tr": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 6099077,
+      "sha256": "49b95a2a674a92f6cf222ed39123ec1888913998107472f18dee3014746dda55",
+      "url": "/dicts/v2/dict_tr.zip",
+      "stats": {
+        "tr": {
+          "words": 220000,
+          "links": 565278
+        }
+      }
+    },
+    "pl": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 8580509,
+      "sha256": "66984c59e4d76f63c350e422045debd9334485b4e2d6d02035af6ea43a906556",
+      "url": "/dicts/v2/dict_pl.zip",
+      "stats": {
+        "pl": {
+          "words": 240000,
+          "links": 943242
+        }
+      }
+    },
+    "cs": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 7075600,
+      "sha256": "77d24343bc47c0fe50bc57beda2be56ac18124611b402d7d81dab3d0c8f77984",
+      "url": "/dicts/v2/dict_cs.zip",
+      "stats": {
+        "cs": {
+          "words": 240000,
+          "links": 733972
+        }
+      }
+    },
+    "sv": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 5831407,
+      "sha256": "647b99ae8c61dc84d970db57713759693982b20082ff451ecbed7a74360f9d11",
+      "url": "/dicts/v2/dict_sv.zip",
+      "stats": {
+        "sv": {
+          "words": 188602,
+          "links": 781361
+        }
+      }
+    },
+    "fi": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 6731241,
+      "sha256": "9bf87462b4bd8f079a5b4bf9eec22ea69646f7e57eec1fd1b0e8aaee3051d885",
+      "url": "/dicts/v2/dict_fi.zip",
+      "stats": {
+        "fi": {
+          "words": 240000,
+          "links": 648412
+        }
+      }
+    },
+    "hu": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 6690474,
+      "sha256": "f18b006795383dbe53cbb99fa0a68cdaaf6f4c8479419554d10fa706aea313fe",
+      "url": "/dicts/v2/dict_hu.zip",
+      "stats": {
+        "hu": {
+          "words": 240000,
+          "links": 641166
+        }
+      }
+    },
+    "el": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 6224829,
+      "sha256": "26de3e8a70a027022f206b268313e56a6dcd10ab121b5d6ed9ddd46ae58775b6",
+      "url": "/dicts/v2/dict_el.zip",
+      "stats": {
+        "el": {
+          "words": 220000,
+          "links": 521098
+        }
+      }
+    },
+    "bg": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 5535631,
+      "sha256": "8aec26c0c27f83f26f4f94d597d898faf23f1131516b82770e427cf9bb127b28",
+      "url": "/dicts/v2/dict_bg.zip",
+      "stats": {
+        "bg": {
+          "words": 200000,
+          "links": 500995
+        }
+      }
+    },
+    "sr": {
+      "version": "2026.12.10.2",
+      "versionCode": 3,
+      "bytes": 11771455,
+      "sha256": "0fe0408ff7b264d04632a2731433660db956f5c3de850e552a561dd402ad083a",
+      "url": "/dicts/v2/dict_sr.zip",
+      "stats": {
+        "sr-Latn": {
+          "words": 199982,
+          "links": 620574
+        },
+        "sr": {
+          "words": 200000,
+          "links": 620600
+        }
+      }
+    },
+    "id": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 5799955,
+      "sha256": "17a0e212bab039e52a92c641db2c7890b43e830ee49911c43a8a7369a3e259ec",
+      "url": "/dicts/v2/dict_id.zip",
+      "stats": {
+        "id": {
+          "words": 96237,
+          "links": 786858
+        }
+      }
+    },
+    "ms": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 1722980,
+      "sha256": "d17147977ce6553c39fe1a6247b3c24d9a12ab3c0a4f7424e4b429564cfb715c",
+      "url": "/dicts/v2/dict_ms.zip",
+      "stats": {
+        "ms": {
+          "words": 56591,
+          "links": 233066
+        }
+      }
+    },
+    "tl": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 1442789,
+      "sha256": "823025fa1782c12494e0a44661c711a8732fb1853f4c7650d2f830cbc2c47aeb",
+      "url": "/dicts/v2/dict_tl.zip",
+      "stats": {
+        "tl": {
+          "words": 32781,
+          "links": 208329
+        }
+      }
+    },
+    "vi": {
+      "version": "2026.12.10",
+      "versionCode": 2,
+      "bytes": 5669110,
+      "sha256": "95451de3281284f08fdecb9be9b0d85c478855b8773963e4e64ed9d711503b6e",
+      "url": "/dicts/v2/dict_vi.zip",
+      "stats": {
+        "vi": {
+          "words": 23423,
+          "links": 795176
+        }
+      }
+    },
+    "tt": {
+      "version": "2026.12.09.4",
+      "versionCode": 20,
+      "bytes": 1490920,
+      "sha256": "a2d2989cdc78f7dbd94c1f2980dd2434b25a4d88d72d650670c789f0fd77486d",
+      "url": "/dicts/v2/dict_tt.zip",
+      "stats": {
+        "tt": {
+          "words": 43136,
+          "links": 143994
+        }
+      }
+    },
+    "ba": {
+      "version": "2026.12.09.4",
+      "versionCode": 20,
+      "bytes": 681345,
+      "sha256": "9a980560d19d7881de9a776854180f39c6007816eff57a69397aa1aaa150df4d",
+      "url": "/dicts/v2/dict_ba.zip",
+      "stats": {
+        "ba": {
+          "words": 49547,
+          "links": 52399
+        }
+      }
+    }
+  }
+}
